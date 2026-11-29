@@ -13,5 +13,4 @@ Python · Pandas · NumPy · Scikit-learn · PyTorch · OpenCV · SQL · Power B
 
 ## Me contacter
 - LinkedIn : [mayas-khemri](https://linkedin.com/in/mayas-khemri-b84a34272)
-- Portfolio : _lien à ajouter_
-- Email : mayaskhemri93@gmail.com
+- Portfolio : https://mayaskhemri.github.io/portfolio/
